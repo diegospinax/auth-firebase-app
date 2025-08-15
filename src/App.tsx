@@ -6,7 +6,7 @@ import AuthForm from "@components/AuthForm";
 
 function App() {
   return (
-    <div className="h-svh w-svw">
+    <div className="h-vh w-vw">
       <Routes>
         <Route index element={<Home />} />
         <Route path="/login" element={<Login />} />
