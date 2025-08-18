@@ -52,8 +52,8 @@ const handleAuth = async (e: FormEvent<HTMLFormElement>) => {
       } else {
         await loginWithEmail(email, password);
       }
-    } catch (err: unknown) {
-      setError(err.message);
+    } catch (error: unknown) {
+      setError(error.message);
     }
   };
 
@@ -150,7 +150,7 @@ const handleAuth = async (e: FormEvent<HTMLFormElement>) => {
 
       <button
         type="submit"
-        className="w-full h-[38px] rounded-md bg-blue-600 text-white px-3 py-1.5 mt-1"
+        className="w-full h-[38px] rounded-md bg-blue-400 hover:bg-blue-500 text-white px-3 py-1.5 mt-1"
       >
         {isRegistering
           ? t("actions.register", { defaultValue: "Registrarse" })

@@ -12,11 +12,10 @@ export default function Login() {
   const { t } = useTranslation();
   const [user] = useAuthState(auth);
 
-  // Montón de estados preocupantes
   const [isRegistering, setIsRegistering] = useState(false);
 
   return (
-    <div className="mx-auto w-[456px] border rounded-md border-neutral-300 shadow-lg bg-white mt-12 p-6">
+    <div className="mx-auto w-[456px] border rounded-md border-neutral-300 shadow-lg bg-white mt-16 p-6">
       <LanguageSwitcher />
       <h2 className="text-center text-[32px] font-semibold mb-3">
         {isRegistering

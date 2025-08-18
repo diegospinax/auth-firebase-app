@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+@theme {
+  --color-custom-bg: #F2F7FA;
+  --color-custom-border: #d8dfe4;
+  --color-custom-distinct: #DDE4E9;
+}

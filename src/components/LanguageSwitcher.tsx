@@ -4,8 +4,8 @@ import { useTranslation } from "react-i18next";
 export default function LanguageSwitcher() {
   const { i18n } = useTranslation();
 
-  const notSelectedClasses = "bg-white text-gray-500 hover:bg-neutral-500 border-gray-500 hover:text-white";
-  const selectedClasses = "bg-blue-600 text-white border-blue-600 hover:bg-blue-800";
+  const notSelectedClasses = "bg-white text-gray-500 hover:bg-neutral-400 border-gray-400 hover:text-white";
+  const selectedClasses = "bg-blue-400 text-white border-blue-400";
 
   return (
     <div className="w-full mb-3">

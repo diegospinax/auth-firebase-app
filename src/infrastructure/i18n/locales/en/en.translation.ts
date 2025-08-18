@@ -44,7 +44,23 @@ const en = {
   error: "An error has occurred",
   login: "Sign In",
   welcome: "Welcome",
-  logout: "Logout"
+  logout: "Logout",
+
+  order: {
+    card: {
+      address: {
+        label: "Delivery address",
+        street: "Street",
+      },
+      tracking_number: "Tracking number",
+      products: "Products",
+    },
+    status: {
+      pending: "pending",
+      delivered: "delivered",
+    },
+    label: "My Orders"
+  }
 };
 
 export default en;
