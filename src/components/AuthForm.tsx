@@ -1,14 +1,18 @@
-import { loginWithEmail, loginWithGoogle, registerWithEmail, type UserRegisterData } from "@infrastructure/firebase/firebase.config";
-import { useState, type FormEvent } from "react";
+import {
+  loginWithEmail,
+  loginWithGoogle,
+  registerWithEmail,
+  type UserRegisterData,
+} from "@infrastructure/firebase/firebase.config";
+import { useState, type FormEvent, type SetStateAction } from "react";
 import { useTranslation } from "react-i18next";
 
 interface Props {
-  setIsRegistering: (value: boolean) => void,
-  isRegistering: boolean
+  setIsRegistering: (value: boolean) => void;
+  isRegistering: boolean;
 }
 
-export default function AuthForm({isRegistering, setIsRegistering}: Props) {
-
+export default function AuthForm({ isRegistering, setIsRegistering }: Props) {
   const { t } = useTranslation();
 
   const [email, setEmail] = useState("");
@@ -17,7 +21,7 @@ export default function AuthForm({isRegistering, setIsRegistering}: Props) {
   const [maritalStatus, setMaritalStatus] = useState("");
   const [error, setError] = useState(null);
 
-const handleAuth = async (e: FormEvent<HTMLFormElement>) => {
+  const handleAuth = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setError(null);
 
@@ -52,8 +56,8 @@ const handleAuth = async (e: FormEvent<HTMLFormElement>) => {
       } else {
         await loginWithEmail(email, password);
       }
-    } catch (error: unknown) {
-      setError(error.message);
+    } catch (error) {
+      setError(error as SetStateAction<null>);
     }
   };
 
